@@ -33,5 +33,22 @@ In order to describe the architecture
 
 ### API
 
+GET http://localhost:8085/users/all
+GET http://localhost:8085/users/{id}
+POST http://localhost:8085/users/{id}
+POST http://localhost:8085/users/{id}
+PUT http://localhost:8085/users/{id}
+DELETE http://localhost:8085/users/{id}
+GET http://localhost:8085/users/{id}
+
+# 6. DEMO
+
+1. I run a get command:
+GET http://localhost:8085/users/all
+
+Expected output:
+
+2. The, I add a user:
+POST http://localhost:8085/users/createadmin
 
 
