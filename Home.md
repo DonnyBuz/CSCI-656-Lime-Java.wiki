@@ -14,11 +14,9 @@ This software architecture document provides an architectural overview of the CS
 
 
 
-# 3. Logical View
-Layers
-
 # 4. Process View
-UML
+
+
 
 # 5. Deployment
-API
+
