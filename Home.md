@@ -25,7 +25,7 @@ In order to develop the software architecture use-case diagrams were used.
 
 # 4. Process View
 
-In order to describe the architecture
+The architecture has been described using a UML diagram. The classes and methods described in the UML diagram were derived from the use-cases show in the use-case diagrams discussed in section 3.
 
 [[https://github.com/DonnyBuz/CSCI-656-Lime-Java/blob/main/UML%20Diagram.png]]
 
@@ -33,13 +33,28 @@ In order to describe the architecture
 
 ### API
 
-GET http://localhost:8085/users/all
-GET http://localhost:8085/users/{id}
-POST http://localhost:8085/users/{id}
-POST http://localhost:8085/users/{id}
-PUT http://localhost:8085/users/{id}
-DELETE http://localhost:8085/users/{id}
-GET http://localhost:8085/users/{id}
+**GET http://localhost:8085/users/all**
+
+* Returns all users and info in JSON format
+
+**GET http://localhost:8085/users/{id}**
+
+* Returns specified users info in JSON format
+
+**POST http://localhost:8085/users/createrenter**
+**POST http://localhost:8085/users/createjuicer**
+**POST http://localhost:8085/users/createadmin**
+
+* User info is provided in JSON format
+
+**PUT http://localhost:8085/users/updateuser/{id}**
+
+* User info is provided in JSON format
+
+**DELETE http://localhost:8085/users/deleteuser/{id}**
+
+* Provided id associate user will be deleted
+
 
 # 6. DEMO
 
