@@ -66,15 +66,15 @@ GET http://localhost:8085/users/all
 
 Expected output:
 
-{
+        {
 
-    "status": "failed",
+        "status": "failed",
 
-    "data": [],
+        "data": [],
 
-    "message": "No users exist."
+        "message": "No users exist."
 
-}
+        }
 
 ### 2. Then, I add a user:
 
@@ -82,19 +82,19 @@ POST http://localhost:8085/users/createadmin
 
 providing:
 
-{"email":"MikesEmail@gmail.com","password":"P@5sW0rD","name":"Mike","ssn":"xxx-xxx-xxxx"}
+        {"email":"MikesEmail@gmail.com","password":"P@5sW0rD","name":"Mike","ssn":"xxx-xxx-xxxx"}
 
 Expected Output:
 
-{
+        {
 
-    "status": "success",
+        "status": "success",
 
-    "data": {"email": "MikesEmail@gmail.com","password": "P@5sW0rD","name": "Mike","ssn": "xxx-xxx-xxxx"},
+        "data": {"email": "MikesEmail@gmail.com","password": "P@5sW0rD","name": "Mike","ssn": "xxx-xxx-xxxx"},
 
-    "message": "Admin registered."
+        "message": "Admin registered."
 
-}
+        }
 
 ### 3. Then, I add a second user:
 
@@ -102,19 +102,19 @@ POST http://localhost:8085/users/createrenter
 
 providing:
 
-{"email":"JimsEmail@gmail.com","password":"123456","name":"Jim","ssn":"123-456-7890"}
+        {"email":"JimsEmail@gmail.com","password":"123456","name":"Jim","ssn":"123-456-7890"}
 
 Expected Output:
 
-{
+        {
 
-    "status": "success",
+        "status": "success",
 
-    "data": {"email": "JimsEmail@gmail.com","password": "123456","name": "Jim","ssn": "123-456-7890"},
+        "data": {"email": "JimsEmail@gmail.com","password": "123456","name": "Jim","ssn": "123-456-7890"},
 
-    "message": "Renter registered."
+        "message": "Renter registered."
 
-}
+        }
 
 ### 4. Then, I add a third user:
 
@@ -122,19 +122,19 @@ POST http://localhost:8085/users/createjuicer
 
 providing:
 
-{"email":"Barabara@yahoo.com","password":"abcde","name":"Barabara","ssn":"987-654-3210"}
+        {"email":"Barabara@yahoo.com","password":"abcde","name":"Barabara","ssn":"987-654-3210"}
 
 Expected Output:
 
-{
+        {
 
-    "status": "success",
+        "status": "success",
 
-    "data": {"email": "Barabara@yahoo.com","password": "abcde","name": "Barabara","ssn": "987-654-3210"},
+        "data": {"email": "Barabara@yahoo.com","password": "abcde","name": "Barabara","ssn": "987-654-3210"},
 
-    "message": "Juicer registered."
+        "message": "Juicer registered."
 
-}
+        }
 
 ### 5. Next, I send a GET command for all users:
 
@@ -142,11 +142,11 @@ POST http://localhost:8085/users/all
 
 Expected Output:
 
-{
+        {
 
-    "status": "success",
+        "status": "success",
 
-    "data": [
+        "data": [
 
         {"userID": "1000","email": "MikesEmail@gmail.com","password": "xxxxxxxxxx","name": "Mike","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"},
 
@@ -154,11 +154,11 @@ Expected Output:
 
         {"userID": "1002","email": "Barabara@yahoo.com","password": "xxxxxxxxxx","name": "Barabara","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"}
 
-    ],
+        ],
 
-    "message": "All users fetched."
+        "message": "All users fetched."
 
-}
+        }
 
 ### 6. Next, I send a GET command for user id 1001:
 
@@ -166,7 +166,7 @@ GET http://localhost:8085/users/1001
 
 Expected Output:
 
-  {
+        {
 
         "status":"success",
 
@@ -178,7 +178,7 @@ Expected Output:
 
         "message":"User record has been fetched."
 
-  }
+        }
 
 ### 7. Next, I send a PUT command to update user id 1001:
 
@@ -210,12 +210,13 @@ PUT http://localhost:8085/users/deleteuser/1001
 
 Expected Output:
 
-  {
+        {
+
         "status":"success",
 
         "message":"User record has been deleted."
 
-  }
+        }
 
 
 ### 9. Finaly, I send a GET command for all users, and see that id 1001 has been deleted:
@@ -224,18 +225,18 @@ GET http://localhost:8085/users/all
 
 Expected Output:
 
-  {
+        {
 
-    "status": "success",
+        "status": "success",
 
-    "data": [
+        "data": [
 
         {"userID": "1000","email": "MikesEmail@gmail.com","password": "xxxxxxxxxx","name": "Mike","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"},
 
         {"userID": "1002","email": "Barabara@yahoo.com","password": "xxxxxxxxxx","name": "Barabara","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"}
 
-    ],
+        ],
 
-    "message": "All users fetched."
+        "message": "All users fetched."
 
-  }
+        }
