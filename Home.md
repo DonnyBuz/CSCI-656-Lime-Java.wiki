@@ -60,7 +60,7 @@ The architecture has been described using a UML diagram. The classes and methods
 
 # 6. DEMO
 
-1. I run a get command:
+### 1. I run a get command:
 
 GET http://localhost:8085/users/all
 
@@ -76,7 +76,7 @@ Expected output:
 
 }
 
-2. Then, I add a user:
+### 2. Then, I add a user:
 
 POST http://localhost:8085/users/createadmin
 
@@ -116,7 +116,7 @@ Expected Output:
 
 }
 
-4. Then, I add a third user:
+### 4. Then, I add a third user:
 
 POST http://localhost:8085/users/createjuicer
 
@@ -136,7 +136,7 @@ Expected Output:
 
 }
 
-5. Next, I send a get command for all users:
+### 5. Next, I send a GET command for all users:
 
 POST http://localhost:8085/users/all
 
@@ -144,6 +144,99 @@ Expected Output:
 
 {
 
+    "status": "success",
 
+    "data": [
+
+        {"userID": "1000","email": "MikesEmail@gmail.com","password": "xxxxxxxxxx","name": "Mike","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"},
+
+        {"userID": "1001","email": "JimsEmail@gmail.com","password": "xxxxxxxxxx","name": "Jim","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"},
+
+{"userID": "1002","email": "Barabara@yahoo.com","password": "xxxxxxxxxx","name": "Barabara","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"}
+
+    ],
+
+    "message": "All users fetched."
+
+}
+
+### 6. Next, I send a GET command for user id 1001:
+
+GET http://localhost:8085/users/1001
+
+Expected Output:
+
+{
+
+"status":"success",
+
+"data":[
+
+{"userID":"1001","email":"JimsEmail@gmail.com","password":"xxxxxxxxxx","name":"Jim","birthday":"null","homeAddress":"null","ssn":"xxx-xx-xxxx"}
+
+],
+
+"message":"User record has been fetched."
+
+}
+
+### 7. Next, I send a PUT command to update user id 1001:
+
+PUT http://localhost:8085/users/updateuser/1001
+
+providing:
+
+{"email":"JIMhasAnewEMAIL@gmail.com","password":"123456","name":"Jim Smith","ssn":"123-456-7890","birthday":"","address":""}
+
+Expected Output:
+
+{
+
+"status":"success",
+
+"data":[
+
+{"userID":"1001","email":"JIMhasAnewEMAIL@gmail.com","password":"xxxxxxxxxx","name":"Jim Smith","birthday":"","homeAddress":"","ssn":"xxx-xx-xxxx"}
+
+],
+
+"message":"User record has been fetched."
+
+}
+
+### 8. Next, I send a DELETE command for id 1001:
+
+PUT http://localhost:8085/users/deleteuser/1001
+
+Expected Output:
+
+{
+
+"status":"success",
+
+"message":"User record has been deleted."
+
+}
+
+
+### 9. Finaly, I send a GET command for all users, and see that id 1001 has been deleted:
+
+GET http://localhost:8085/users/all
+
+Expected Output:
+
+{
+
+    "status": "success",
+
+    "data": [
+
+        {"userID": "1000","email": "MikesEmail@gmail.com","password": "xxxxxxxxxx","name": "Mike","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"},
+
+{"userID": "1002","email": "Barabara@yahoo.com","password": "xxxxxxxxxx","name": "Barabara","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"}
+
+    ],
+
+    "message": "All users fetched."
 
 }
