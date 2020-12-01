@@ -1,0 +1,24 @@
+Welcome to the CSCI-656-Lime-Java wiki!
+
+# 1. Introduction
+
+### 1.1 Purpose
+
+This document provides an architectural overview of the system. Specifically use-case and UML, unified modeling language, diagrams were the chosen tools to describe the architecture. This document also provides the API for the application.
+
+### 1.2 Scope
+
+This software architecture document provides an architectural overview of the CSCI-656-Lime software application. This software application is being developed to further understanding of software architecture. The existing software application Lime was used as a . The scope of this software project is the creation of a basic software architecture, implementation of the determined architecture in java, and deployment utilizing a simple API.
+
+# 2. Use-Case View
+
+
+
+# 3. Logical View
+Layers
+
+# 4. Process View
+UML
+
+# 5. Deployment
+API
