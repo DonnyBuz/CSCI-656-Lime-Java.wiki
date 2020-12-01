@@ -12,7 +12,7 @@ This software architecture document provides an architectural overview of the CS
 
 # 2. Use-Case View
 
-In order to develop the software architecture use-case diagrams were used.
+In order to develop the software architecture use-case diagrams were used. Below are use-case diagrams for eight subsystems.
 
 [[https://github.com/DonnyBuz/CSCI-656-Lime-Java/blob/main/UseCaseDiagrams/Use-Case%20Diagram1.png]]
 [[https://github.com/DonnyBuz/CSCI-656-Lime-Java/blob/main/UseCaseDiagrams/Use-Case%20Diagram2.png]]
