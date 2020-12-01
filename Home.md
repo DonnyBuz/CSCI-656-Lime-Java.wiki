@@ -42,7 +42,9 @@ The architecture has been described using a UML diagram. The classes and methods
 * Returns specified users info in JSON format
 
 **POST http://localhost:8085/users/createrenter**
+
 **POST http://localhost:8085/users/createjuicer**
+
 **POST http://localhost:8085/users/createadmin**
 
 * User info is provided in JSON format
@@ -59,11 +61,43 @@ The architecture has been described using a UML diagram. The classes and methods
 # 6. DEMO
 
 1. I run a get command:
+
 GET http://localhost:8085/users/all
 
 Expected output:
 
+{
+
+    "status": "failed",
+
+    "data": [],
+
+    "message": "No users exist."
+
+}
+
 2. The, I add a user:
+
 POST http://localhost:8085/users/createadmin
+
+providing:
+
+{"email":"MikesEmail@gmail.com","password":"P@5sW0rD","name":"Mike","ssn":"xxx-xxx-xxxx"}
+
+Expected Output:
+
+``{
+    "status": "success",
+    "data": {
+        {
+            "email": "email@email.com",
+            "password": "something",
+            "name": "Mike",
+            "ssn": "xxx-xxx-xxxx"
+        }
+    },
+    "message": "Admin registered."
+}``
+
 
 
