@@ -76,7 +76,7 @@ Expected output:
 
 }
 
-2. The, I add a user:
+2. Then, I add a user:
 
 POST http://localhost:8085/users/createadmin
 
@@ -86,18 +86,64 @@ providing:
 
 Expected Output:
 
-``{
+{
+
     "status": "success",
-    "data": {
-        {
-            "email": "email@email.com",
-            "password": "something",
-            "name": "Mike",
-            "ssn": "xxx-xxx-xxxx"
-        }
-    },
+
+    "data": {"email": "MikesEmail@gmail.com","password": "P@5sW0rD","name": "Mike","ssn": "xxx-xxx-xxxx"},
+
     "message": "Admin registered."
-}``
+
+}
+
+### 3. Then, I add a second user:
+
+POST http://localhost:8085/users/createrenter
+
+providing:
+
+{"email":"JimsEmail@gmail.com","password":"123456","name":"Jim","ssn":"123-456-7890"}
+
+Expected Output:
+
+{
+
+    "status": "success",
+
+    "data": {"email": "JimsEmail@gmail.com","password": "123456","name": "Jim","ssn": "123-456-7890"},
+
+    "message": "Renter registered."
+
+}
+
+4. Then, I add a third user:
+
+POST http://localhost:8085/users/createjuicer
+
+providing:
+
+{"email":"Barabara@yahoo.com","password":"abcde","name":"Barabara","ssn":"987-654-3210"}
+
+Expected Output:
+
+{
+
+    "status": "success",
+
+    "data": {"email": "Barabara@yahoo.com","password": "abcde","name": "Barabara","ssn": "987-654-3210"},
+
+    "message": "Juicer registered."
+
+}
+
+5. Next, I send a get command for all users:
+
+POST http://localhost:8085/users/all
+
+Expected Output:
+
+{
 
 
 
+}
