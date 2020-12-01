@@ -8,7 +8,7 @@ This document provides an architectural overview of the system. Specifically use
 
 ### 1.2 Scope
 
-This software architecture document provides an architectural overview of the CSCI-656-Lime software application. This software application is being developed to further an understanding of software architecture. This software is only based conceptually on the existing Lime application. The scope of this software project is the creation of a basic software architecture, implementation of the determined architecture in java, and deployment utilizing a simple API.
+This software architecture document provides an architectural overview of the CSCI-656-Lime software application. The application is being developed to further an understanding of software architecture and is only based conceptually on the existing Lime application. The scope of this software project is the creation of a basic software architecture, implementation of the determined architecture in java, and deployment utilizing a simple API.
 
 # 2. Use-Case View
 
