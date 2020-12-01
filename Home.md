@@ -152,7 +152,7 @@ Expected Output:
 
         {"userID": "1001","email": "JimsEmail@gmail.com","password": "xxxxxxxxxx","name": "Jim","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"},
 
-{"userID": "1002","email": "Barabara@yahoo.com","password": "xxxxxxxxxx","name": "Barabara","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"}
+        {"userID": "1002","email": "Barabara@yahoo.com","password": "xxxxxxxxxx","name": "Barabara","birthday": "null","homeAddress": "null","ssn": "xxx-xx-xxxx"}
 
     ],
 
@@ -168,15 +168,15 @@ Expected Output:
 
   {
 
-  "status":"success",
+        "status":"success",
 
-  "data":[
+        "data":[
 
-  {"userID":"1001","email":"JimsEmail@gmail.com","password":"xxxxxxxxxx","name":"Jim","birthday":"null","homeAddress":"null","ssn":"xxx-xx-xxxx"}
+        {"userID":"1001","email":"JimsEmail@gmail.com","password":"xxxxxxxxxx","name":"Jim","birthday":"null","homeAddress":"null","ssn":"xxx-xx-xxxx"}
 
-  ],
+        ],
 
-  "message":"User record has been fetched."
+        "message":"User record has been fetched."
 
   }
 
@@ -186,21 +186,21 @@ PUT http://localhost:8085/users/updateuser/1001
 
 providing:
 
-  {"email":"JIMhasAnewEMAIL@gmail.com","password":"123456","name":"Jim Smith","ssn":"123-456-7890","birthday":"","address":""}
+        {"email":"JIMhasAnewEMAIL@gmail.com","password":"123456","name":"Jim Smith","ssn":"123-456-7890","birthday":"","address":""}
 
 Expected Output:
 
   {
 
-  "status":"success",
+        "status":"success",
 
-  "data":[
+        "data":[
 
-  {"userID":"1001","email":"JIMhasAnewEMAIL@gmail.com","password":"xxxxxxxxxx","name":"Jim Smith","birthday":"","homeAddress":"","ssn":"xxx-xx-xxxx"}
+        {"userID":"1001","email":"JIMhasAnewEMAIL@gmail.com","password":"xxxxxxxxxx","name":"Jim Smith","birthday":"","homeAddress":"","ssn":"xxx-xx-xxxx"}
 
-  ],
+        ],
 
-  "message":"User record has been fetched."
+        "message":"User record has been fetched."
 
   }
 
@@ -211,10 +211,9 @@ PUT http://localhost:8085/users/deleteuser/1001
 Expected Output:
 
   {
+        "status":"success",
 
-  "status":"success",
-
-  "message":"User record has been deleted."
+        "message":"User record has been deleted."
 
   }
 
