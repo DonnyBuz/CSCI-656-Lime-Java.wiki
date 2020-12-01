@@ -12,11 +12,11 @@ This software architecture document provides an architectural overview of the CS
 
 # 2. Use-Case View
 
-
+[[https://github.com/DonnyBuz/CSCI-656-Lime-Java/blob/main/Use-Case%20Diagram.png]]
 
 # 4. Process View
 
-
+[[https://github.com/DonnyBuz/CSCI-656-Lime-Java/blob/main/UML%20Diagram.png]]
 
 # 5. Deployment
 
